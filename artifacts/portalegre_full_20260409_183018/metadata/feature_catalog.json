@@ -1,0 +1,69 @@
+{
+  "features": [
+    {
+      "name": "rate_approved_1st_sem",
+      "formula": "Curricular_units_1st_sem_approved/Curricular_units_1st_sem_enrolled",
+      "description": "Tasa de aprobación del primer semestre"
+    },
+    {
+      "name": "rate_approved_2nd_sem",
+      "formula": "Curricular_units_2nd_sem_approved/Curricular_units_2nd_sem_enrolled",
+      "description": "Tasa de aprobación del segundo semestre"
+    },
+    {
+      "name": "rate_evaluated_1st_sem",
+      "formula": "Curricular_units_1st_sem_evaluations/Curricular_units_1st_sem_enrolled",
+      "description": "Tasa de evaluaciones del primer semestre"
+    },
+    {
+      "name": "rate_evaluated_2nd_sem",
+      "formula": "Curricular_units_2nd_sem_evaluations/Curricular_units_2nd_sem_enrolled",
+      "description": "Tasa de evaluaciones del segundo semestre"
+    },
+    {
+      "name": "total_approved_year1",
+      "formula": "Curricular_units_1st_sem_approved+Curricular_units_2nd_sem_approved",
+      "description": "Total de unidades aprobadas en el primer año"
+    },
+    {
+      "name": "total_evaluations_year1",
+      "formula": "Curricular_units_1st_sem_evaluations+Curricular_units_2nd_sem_evaluations",
+      "description": "Total de evaluaciones en el primer año"
+    },
+    {
+      "name": "total_enrolled_year1",
+      "formula": "Curricular_units_1st_sem_enrolled+Curricular_units_2nd_sem_enrolled",
+      "description": "Total de unidades inscritas en el primer año"
+    },
+    {
+      "name": "mean_grade_year1",
+      "formula": "(Curricular_units_1st_sem_grade+Curricular_units_2nd_sem_grade)/2",
+      "description": "Promedio simple de calificaciones del primer año"
+    },
+    {
+      "name": "delta_approved_s2_s1",
+      "formula": "Curricular_units_2nd_sem_approved-Curricular_units_1st_sem_approved",
+      "description": "Cambio en aprobaciones de segundo vs primer semestre"
+    },
+    {
+      "name": "delta_grade_s2_s1",
+      "formula": "Curricular_units_2nd_sem_grade-Curricular_units_1st_sem_grade",
+      "description": "Cambio en calificación de segundo vs primer semestre"
+    },
+    {
+      "name": "is_debtor",
+      "formula": "int(Debtor)",
+      "description": "Indicador binario de deuda"
+    },
+    {
+      "name": "has_scholarship",
+      "formula": "int(Scholarship_holder)",
+      "description": "Indicador binario de beca"
+    },
+    {
+      "name": "is_displaced",
+      "formula": "int(Displaced)",
+      "description": "Indicador binario de desplazamiento"
+    }
+  ]
+}

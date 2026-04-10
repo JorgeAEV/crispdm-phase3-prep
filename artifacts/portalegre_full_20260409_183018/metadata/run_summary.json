@@ -1,0 +1,27 @@
+{
+  "run_id": "portalegre_full_20260409_183018",
+  "project_name": "crispdm_phase3_portalegre",
+  "rows_raw": 4424,
+  "rows_selected": 4424,
+  "rows_cleaned": 4424,
+  "rows_features": 4424,
+  "n_columns_features": 50,
+  "target_distribution": {
+    "Graduate": 2209,
+    "Dropout": 1421,
+    "Enrolled": 794
+  },
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "cleaning_summary": {
+    "duplicates_removed": 0
+  },
+  "n_feature_catalog": 13,
+  "n_train": 3539,
+  "n_test": 885,
+  "n_model_features": 81,
+  "profile_report": null
+}

@@ -1,0 +1,59 @@
+project_name: "crispdm_phase3_portalegre"
+run_name: "portalegre_full"
+random_state: 42
+artifacts_dir: "artifacts"
+
+data_source:
+  mode: "csv"            # csv | uci
+  csv_path: "data/data.csv"
+  sep: ";"
+  uci_id: 697
+
+target:
+  column: "Target"
+  mode: "multiclass"     # multiclass | binary_dropout
+  positive_label: "Dropout"
+
+selection:
+  profile: "all"         # enrollment_only | enrollment_plus_1st_sem | all | explicit
+  include_columns: []
+  exclude_columns: []
+  drop_id_like: false
+
+cleaning:
+  drop_duplicates: true
+  coerce_numeric: false
+  outlier_clipping:
+    enabled: false
+    lower_quantile: 0.01
+    upper_quantile: 0.99
+
+features:
+  enabled: true
+  add_academic_rates: true
+  add_semester_aggregates: true
+  add_semester_deltas: true
+  add_binary_flags: true
+
+formatting:
+  test_size: 0.2
+  stratify: true
+  numeric_imputer: "median"
+  categorical_imputer: "most_frequent"
+  scaler: "standard"     # standard | none
+  one_hot_drop: null
+  sparse_output: false
+
+validation:
+  use_pandera_if_available: true
+  fail_on_error: false
+
+profiling:
+  enabled: false
+
+exports:
+  save_csv: true
+  save_parquet: true
+  save_preprocessor: true
+  save_feature_catalog: true
+  save_reports: true
